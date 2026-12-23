@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+.aws/
+credentials
+*.pem
+*.key
+
+# Local datasets
+data/
+*.parquet
+*.duckdb
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# AWS CDK generated files
+cdk.out/
