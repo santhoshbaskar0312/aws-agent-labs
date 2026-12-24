@@ -1,0 +1,3 @@
+Airline Ops Assistant - Lab 1
+This file is used to test IAM read-only permissions.
+Overall airline cancellation rate: 1.27%
